@@ -1,0 +1,19 @@
+# Python packages this project needs. Install with:  pip install -r requirements.txt
+# Keep only what your project actually uses. Add a version if it matters, e.g. pandas==2.2.3
+
+# Testing (keep this)
+pytest
+
+# Data Analytics: uncomment what you use
+# pandas
+# matplotlib
+# jupyter
+
+# Software Engineering: uncomment what you use
+# fastapi
+# uvicorn
+# requests
+
+# AI APIs: uncomment if your code calls a model directly
+# anthropic
+# python-dotenv

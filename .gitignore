@@ -1,0 +1,32 @@
+# Secrets: never commit these
+.env
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# JavaScript (if you build in JS)
+node_modules/
+dist/
+build/
+
+# Data you shouldn't commit (large or private). Add your own paths.
+*.sqlite
+*.db
+data/private/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
